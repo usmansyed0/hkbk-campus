@@ -2,8 +2,8 @@
 
 A website for HKBK Group of Institutions, Nagawara, Bengaluru, with a first-person walking tour of the campus.
 
-**Live site: https://namelessmonsterr.github.io/hkbk-campus/**
-**Campus walk: https://namelessmonsterr.github.io/hkbk-campus/walk/**
+**Live site: https://usmansyed0.github.io/hkbk-campus/**
+**Campus walk: https://usmansyed0.github.io/hkbk-campus/walk/**
 
 ## What is in it
 
